@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Latest Articles</h2>
+<ul>
+  {% for slug, article in articles.items() %}
+    <li><a href="/article/{{ slug }}">{{ article.title }}</a></li>
+  {% endfor %}
+</ul>
+{% endblock %}

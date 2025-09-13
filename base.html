@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{ title if title else "Insurance Blog" }}</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+  <!-- Google AdSense script inserted as requested -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5504233917685167"
+       crossorigin="anonymous"></script>
+  <!-- End AdSense script -->
+</head>
+<body>
+  <header>
+    <h1><a href="/">Insurance Blog</a></h1>
+    <nav>
+      <a href="/">Home</a>
+      <a href="/article/cancer">Cancer</a>
+      <a href="/article/auto-insurance">Auto Insurance</a>
+      <a href="/article/health-insurance">Other Insurance</a>
+    </nav>
+  </header>
+  <main>
+    {% block content %}{% endblock %}
+  </main>
+  <footer>
+    <p>&copy; {{ 2025 }} Insurance Blog</p>
+  </footer>
+</body>
+</html>
